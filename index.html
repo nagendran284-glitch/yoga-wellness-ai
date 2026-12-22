@@ -1,1 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yoga Wellness AI</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f8f2;color:#24352c}
+header{background:#174d3b;color:white;text-align:center;padding:35px 15px}
+header h1{font-size:32px;margin:0 0 10px}
+header p{margin:5px}
+nav{background:#103b2d;padding:14px;text-align:center}
+nav a{color:white;text-decoration:none;margin:10px;font-weight:bold}
+main{max-width:950px;margin:auto;padding:20px}
+.hero{background:#dcefe2;padding:28px;border-radius:15px;text-align:center}
+h2{color:#176343}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px}
+.card{background:white;padding:20px;border-radius:12px;box-shadow:0 2px 8px #0001}
+button{background:#176343;color:white;border:0;border-radius:8px;padding:12px;cursor:pointer}
+input{width:100%;padding:12px;border:1px solid #aaa;border-radius:8px;margin:10px 0}
+#answer{background:#e5f2e9;padding:15px;border-radius:10px;margin-top:12px;white-space:pre-wrap}
+footer{text-align:center;background:#174d3b;color:white;padding:20px;margin-top:30px}
+</style>
+</head>
+<body>
 
+<header>
+<h1>🧘 Yoga Wellness AI</h1>
+<p>Discover Balance • Build Strength • Live Mindfully</p>
+<p>Yoga Education and Daily Wellness</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#yoga">Yoga</a>
+<a href="#routine">Routine</a>
+<a href="#assistant">AI Assistant</a>
+</nav>
+
+<main>
+<section class="hero" id="about">
+<h2>Welcome to Yoga Wellness AI</h2>
+<p>Explore the traditional wisdom of yoga with the support of modern artificial intelligence.</p>
+<p>Our mission is to make yoga knowledge and wellness education accessible to everyone.</p>
+</section>
+
+<section id="yoga">
+<h2>Explore Yoga Asanas</h2>
+<div class="grid">
+<div class="card">
+<h3>🌳 Vrikshasana</h3>
+<p>Tree Pose</p>
+<p>Supports balance, concentration and stability.</p>
+</div>
+<div class="card">
+<h3>🐍 Bhujangasana</h3>
+<p>Cobra Pose</p>
+<p>Develops spinal extension and strengthens the back.</p>
+</div>
+<div class="card">
+<h3>🧘 Vajrasana</h3>
+<p>Thunderbolt Pose</p>
+<p>A seated posture for calm and mindful breathing.</p>
+</div>
+<div class="card">
+<h3>🌸 Balasana</h3>
+<p>Child's Pose</p>
+<p>A gentle resting posture.</p>
+</div>
+</div>
+</section>
+
+<section id="routine">
+<h2>Daily Wellness Routine</h2>
+<div class="card">
+<p>🌅 Morning: Gentle warm-up and yoga practice</p>
+<p>🌬️ Pranayama: Comfortable, mindful breathing</p>
+<p>🧘 Meditation: Quiet time for mental relaxation</p>
+<p>🌙 Evening: Gentle stretching and relaxation</p>
+</div>
+</section>
+
+<section id="assistant">
+<h2>🤖 Yoga Wellness AI Assistant</h2>
+<div class="card">
+<p>Ask a question about yoga, meditation or wellness.</p>
+<input id="question" placeholder="Example: Explain Vrikshasana">
+<button onclick="askAI()">Ask Assistant</button>
+<div id="answer">Your yoga guidance will appear here.</div>
+</div>
+</section>
+</main>
+
+<footer>
+<p>Yoga Wellness AI</p>
+<p>Created for yoga education and wellness awareness.</p>
+<p>Practice mindfully and respect your body's limits.</p>
+</footer>
+
+<script>
+function askAI(){
+let q=document.getElementById("question").value.toLowerCase();
+let answer="Please explore yoga with a qualified yoga teacher. Try asking about an asana, pranayama or meditation.";
+if(q.includes("vriksha")||q.includes("tree")){
+answer="Vrikshasana (Tree Pose): Stand on one leg, place the other foot against the inner calf or thigh, keep your balance and bring your hands together. Breathe naturally. Use wall support if needed.";
+}else if(q.includes("bhujanga")||q.includes("cobra")){
+answer="Bhujangasana (Cobra Pose): Lie on your stomach, place your palms near your chest and gently lift your chest while keeping the movement comfortable. Avoid forcing your lower back.";
+}else if(q.includes("vajra")){
+answer="Vajrasana (Thunderbolt Pose): Kneel and sit gently on your heels. Keep your spine upright. Use a cushion if needed.";
+}else if(q.includes("balasana")||q.includes("child")){
+answer="Balasana (Child's Pose): Kneel, gently fold forward and rest your forehead on a comfortable support. Breathe naturally.";
+}else if(q.includes("meditation")){
+answer="Meditation: Sit comfortably, relax your shoulders and observe your natural breathing. Begin with 5 minutes.";
+}else if(q.includes("pranayama")||q.includes("breathing")){
+answer="Pranayama: Begin with gentle natural breathing and relaxed awareness. Avoid forceful breathing or breath retention without proper guidance.";
+}else if(q.includes("yoga")){
+answer="Yoga combines physical postures, breathing practices, relaxation and meditation. Practise according to your ability and learn under qualified guidance.";
+}
+document.getElementById("answer").innerText=answer;
+}
+</script>
+
+</body>
+</html>
